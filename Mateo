@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>McBurger — Fastfood Restaurant</title>
+  <meta name="description" content="Uitgebreide fastfood restaurant website template met menu, acties, over ons en contact." />
+  <style>
+    :root{--accent:#ffcc00;--red:#d32f2f;--dark:#222;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;color:var(--dark)}
+    header{background:var(--red);color:#fff;padding:18px 20px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;font-size:20px}
+    nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .hero{background:url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;color:#fff;text-align:center;padding:100px 20px}
+    .hero h1{font-size:clamp(28px,5vw,52px);margin:0}
+    .hero p{max-width:600px;margin:16px auto;font-size:18px}
+    .btn{background:var(--accent);color:#000;padding:12px 18px;border-radius:6px;text-decoration:none;font-weight:700;display:inline-block}
+    main{padding:40px 20px;max-width:1200px;margin:0 auto}
+    section{margin-bottom:60px}
+    h2{font-size:28px;margin-bottom:20px;color:var(--red)}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+    .item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.1)}
+    .item img{width:100%;height:160px;object-fit:cover}
+    .item .info{padding:14px}
+    .item .info h3{margin:0;font-size:20px}
+    .item .info p{margin:6px 0;color:var(--muted)}
+    .item .info .price{font-weight:700;color:var(--red)}
+    .deals{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+    .deal{background:var(--red);color:#fff;border-radius:12px;padding:20px}
+    .deal h3{margin:0 0 12px}
+    .about,.contact{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+    .about img,.contact iframe{width:100%;border-radius:12px}
+    form label{display:block;margin-top:12px;font-weight:600}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+    footer{background:#111;color:#fff;text-align:center;padding:20px}
+    @media(max-width:800px){.about,.contact{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🍔 McBurger</div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#deals">Acties</a>
+      <a href="#about">Over ons</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welkom bij McBurger</h1>
+    <p>Heerlijke burgers, knapperige friet en ijskoude drankjes. Bestel online of kom gezellig langs in ons restaurant!</p>
+    <a href="#menu" class="btn">Bekijk ons menu</a>
+  </section>
+
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="menu-grid">
+        <div class="item"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=60" alt="Burger"><div class="info"><h3>Cheeseburger</h3><p>Sappige beefburger met kaas</p><div class="price">€4,50</div></div></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=60" alt="Friet"><div class="info"><h3>Friet Medium</h3><p>Knapperig en goudgeel</p><div class="price">€2,50</div></div></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1604909052743-82cbb66e37de?auto=format&fit=crop&w=800&q=60" alt="Cola"><div class="info"><h3>Cola 0,5L</h3><p>Verfrissend en koud</p><div class="price">€2,00</div></div></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1617196039897-1ab9f0c8e3fb?auto=format&fit=crop&w=800&q=60" alt="Ijs"><div class="info"><h3>Softijs</h3><p>Vanille of chocolade topping</p><div class="price">€1,50</div></div></div>
+      </div>
+    </section>
+
+    <section id="deals">
+      <h2>Acties & Deals</h2>
+      <div class="deals">
+        <div class="deal"><h3>2 voor €6</h3><p>Kies twee burgers naar keuze en betaal maar €6. Alleen deze week!</p></div>
+        <div class="deal"><h3>Family Deal</h3><p>4 Burgers + 2 Friet groot + 4 drankjes voor €20. Perfect om te delen.</p></div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <h2>Over ons</h2>
+        <p>Bij McBurger draait alles om snelheid, smaak en gezelligheid. Onze missie is om iedereen een lekkere maaltijd aan te bieden voor een eerlijke prijs. Met verse ingrediënten en een glimlach serveren we dagelijks duizenden gasten.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=60" alt="Restaurant interieur">
+    </section>
+
+    <section id="contact" class="contact">
+      <div>
+        <h2>Contact & Locatie</h2>
+        <p><strong>Adres:</strong> Fastfoodstraat 123, 1000 Brussel</p>
+        <p><strong>Telefoon:</strong> 012-345678</p>
+        <p><strong>E-mail:</strong> info@mcburger.com</p>
+        <form onsubmit="alert('Bericht verstuurd!');return false;">
+          <label>Naam</label>
+          <input type="text" required>
+          <label>Email</label>
+          <input type="email" required>
+          <label>Bericht</label>
+          <textarea rows="4" required></textarea>
+          <button class="btn" style="margin-top:12px">Verstuur</button>
+        </form>
+      </div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2518.405189211837!2d4.351721615746692!3d50.85033997953251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c3801bbf8b3f%3A0x40099ab2f4d5b40!2sBrussel!5e0!3m2!1snl!2sbe!4v1636463200000!5m2!1snl!2sbe" width="100%" height="300" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 McBurger — Dit is een demo template</p>
+  </footer>
+</body>
+</html>
